@@ -11,7 +11,7 @@ struct LoadBalancer {
 
 fn main() {
     println!("{}", "===============================================".magenta());
-    println!("{}", "   ⚡ MINI-NGINX: High-Performance Load Balancer ⚡   ".bold().cyan());
+    println!("{}", "   ⚡ load-balancer-RUST: High-Performance Load Balancer ⚡   ".bold().cyan());
     println!("{}", "===============================================".magenta());
 
     let lb = Arc::new(Mutex::new(LoadBalancer {

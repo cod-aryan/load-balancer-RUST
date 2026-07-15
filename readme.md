@@ -1,4 +1,4 @@
-# ⚡ Mini-Nginx: High-Performance Rust Load Balancer
+# ⚡ load-balancer-RUST: High-Performance Rust Load Balancer
 
 A lightweight, multi-threaded HTTP reverse proxy and load balancer built from scratch in Rust. It intercepts incoming TCP connections on a central port and forwards them across a pool of backend servers using a Round-Robin scheduling algorithm.
 

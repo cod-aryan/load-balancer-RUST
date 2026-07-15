@@ -1,5 +1,5 @@
 [package]
-name = "mini-nginx"
+name = "load-balancer-RUST"
 version = "0.1.0"
 edition = "2024"
 
